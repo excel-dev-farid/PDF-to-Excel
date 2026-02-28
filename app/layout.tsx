@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "PDF to Excel Converter",
-  description: "Convert PDF files to Excel spreadsheets with ease",
+  title: "EDI Automation Pro | Enterprise Document Intelligence",
+  description: "Transform, manage, and automate business document exchange with AI-powered EDI solutions. Seamlessly convert invoices and documents into standard electronic formats.",
 };
 
 export default function RootLayout({
